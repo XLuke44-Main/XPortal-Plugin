@@ -1,0 +1,16 @@
+name: XPortal
+main: xluke44.xportal.XPortalPlugin
+author: XLuke44
+version: 1.0.3
+description: Portal plugin
+commands:
+  xportal:
+    description: Create and manage portals.
+    usage: /xportal <version|author|list|remove|wand|create>
+permissions:
+  xportal.admin:
+    description: Allows to manage portals.
+    default: op
+  xportal.public:
+    description: Allows check plugin version and author.
+    default: true
